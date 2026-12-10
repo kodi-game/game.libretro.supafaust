@@ -6,7 +6,7 @@ Supafaust is a SNES emulator for multicore ARM Linux platforms. It is particular
 
 ### License
 
-GPLv2+
+GPL-2.0-or-later
 
 ### Icon
 
